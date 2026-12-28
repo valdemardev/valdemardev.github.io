@@ -6,8 +6,8 @@
   --text: #303030;
   --muted: #727272;
   --border: #e5e5e5;
-  --accent: #1d4ed8;
-  --accent-soft: rgba(29, 78, 216, 0.08);
+  --accent: #02233d;
+  --accent-soft: rgba(2, 35, 61, 0.08);
   --code: #f3f3f3;
   color-scheme: light;
 }
@@ -18,8 +18,8 @@
   --text: #e7e7e7;
   --muted: #aaa;
   --border: #3a3a3b;
-  --accent: #8ab4ff;
-  --accent-soft: rgba(138, 180, 255, 0.12);
+  --accent: #8fc4ee;
+  --accent-soft: rgba(143, 196, 238, 0.12);
   --code: #29292b;
   color-scheme: dark;
 }
@@ -847,3 +847,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .project { grid-template-columns: minmax(0, 1fr); row-gap: 4px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+/* The accent is close to the text color, so links in running text are underlined */
+.page-content p a, .page-content li > a, .page-content .source a, .project h3 a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.page-content .topics-index a { text-decoration: none; }
