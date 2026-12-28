@@ -19,6 +19,7 @@
   document.documentElement.setAttribute('data-theme', t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
 }());
 </script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
 <link rel="stylesheet" href="{{ '/css/main.css' | relative_url }}">
 </head>
 <body class="page-{{ page.body_class | default: 'plain' }}">
