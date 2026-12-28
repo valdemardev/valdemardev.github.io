@@ -7,10 +7,9 @@ timezone: America/Sao_Paulo
 nav:
   - [About, /]
   - [Story, /pages/story/]
-  - [Projects, /pages/projects/]
   - [Publications, /pages/publications/]
+  - [Talks, /pages/talks/]
+  - [Projects, /pages/projects/]
   - [Concepts, /pages/concepts/]
-  - [Collaborators, /pages/collaborators/]
-  - [Code, /pages/code/]
   - [CV, /pages/resume/]
 exclude: [README.md]

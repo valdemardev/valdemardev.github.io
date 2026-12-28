@@ -1,0 +1,40 @@
+---
+layout: page
+title: "Optimization Concepts"
+summary: "Mathematical programming, matheuristics and risk, explained in plain words."
+body_class: plain
+permalink: /pages/concepts/optimization/
+---
+<h2 class="topics-index-title">Topics</h2>
+<ul class="topics-index">
+<li><a href="#mathematical-programming">Mathematical Programming</a></li>
+<li><a href="#matheuristics">Matheuristics</a></li>
+<li><a href="#uncertainty-and-risk">Uncertainty and Risk</a></li>
+</ul>
+<details class="concept-topic" id="mathematical-programming" open><summary><span class="concept-topic-title">Mathematical Programming</span><span class="concept-topic-count">2 questions</span></summary>
+<div class="concept-topic-body">
+<h3>What is mixed-integer programming?</h3>
+<p>A way to describe a decision problem with variables that can be whole numbers, such as whether a physician works a given shift. A solver then searches for the best plan that respects every rule.</p>
+<p class="source">Used in: <a href="/pages/publications/">Physician scheduling</a> and <a href="/pages/projects/">train crew scheduling</a></p>
+<h3>What is a lower bound?</h3>
+<p>In a minimization problem, it is a proven limit on how good any solution can be. The closer it sits to the plan in hand, the more certain you can be of that plan.</p>
+<p class="source">Used in: <a href="https://doi.org/10.1080/01605682.2022.2125841">The 2023 paper on linear approximations</a></p>
+</div></details>
+<details class="concept-topic" id="matheuristics"><summary><span class="concept-topic-title">Matheuristics</span><span class="concept-topic-count">2 questions</span></summary>
+<div class="concept-topic-body">
+<h3>What is relax-and-fix?</h3>
+<p>A method for models that are too large to solve at once. It builds a solution piece by piece, fixing each part before moving to the next.</p>
+<p class="source">Used in: <a href="https://doi.org/10.1016/j.omega.2026.103651">The 2026 paper in Omega</a></p>
+<h3>What is fix-and-optimize?</h3>
+<p>A method that improves an existing solution. It keeps most of the plan fixed and reopens one part at a time.</p>
+<p class="source">Used in: <a href="https://doi.org/10.1016/j.omega.2026.103651">The 2026 paper in Omega</a></p>
+</div></details>
+<details class="concept-topic" id="uncertainty-and-risk"><summary><span class="concept-topic-title">Uncertainty and Risk</span><span class="concept-topic-count">2 questions</span></summary>
+<div class="concept-topic-body">
+<h3>What is conditional value at risk?</h3>
+<p>A measure of how bad the worst cases are on average. It is often written CVaR.</p>
+<p class="source">Used in: <a href="/pages/projects/">Electricity purchasing under hydrological risk</a></p>
+<h3>What is Monte Carlo simulation used for?</h3>
+<p>It generates many possible futures, so that a decision can be judged across all of them and not only the expected one.</p>
+<p class="source">Used in: <a href="/pages/projects/">Electricity purchasing under hydrological risk</a></p>
+</div></details>

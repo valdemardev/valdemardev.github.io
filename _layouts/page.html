@@ -12,26 +12,34 @@
 <meta property="og:description" content="{{ page.summary | default: site.description }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:image" content="{{ '/static/photo.jpg' | absolute_url }}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="{{ '/static/favicon.svg' | relative_url }}">
+<script>
+(function () {
+  var t; try { t = localStorage.getItem('theme'); } catch (e) {}
+  document.documentElement.setAttribute('data-theme', t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+}());
+</script>
 <link rel="stylesheet" href="{{ '/css/main.css' | relative_url }}">
 </head>
-<body>
-<header class="top"><div class="w">
-<a class="name" href="{{ '/' | relative_url }}">Valdemar Devesse</a>
-<nav aria-label="Main">{% for n in site.nav %}
-<a href="{{ n[1] | relative_url }}"{% if page.url == n[1] %} aria-current="page"{% endif %}>{{ n[0] }}</a>{% endfor %}
+<body class="page-{{ page.body_class | default: 'plain' }}">
+<header class="site-header"><div class="nav-shell">
+<a class="site-brand" href="{{ '/' | relative_url }}"><strong>Valdemar</strong> Devesse</a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"><span class="sr-only">Toggle navigation</span><span></span><span></span><span></span></button>
+<nav id="site-navigation" class="site-navigation" aria-label="Main navigation">{% for n in site.nav %}
+{% assign on = false %}{% if page.url == n[1] %}{% assign on = true %}{% elsif n[1] != "/" and page.url contains n[1] %}{% assign on = true %}{% endif %}<a href="{{ n[1] | relative_url }}"{% if on %} class="active" aria-current="page"{% endif %}>{{ n[0] }}</a>{% endfor %}
+<button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><span aria-hidden="true">◐</span></button>
 </nav>
 </div></header>
-<main class="w">
-<h1>{{ page.title }}</h1>
-{% if page.subtitle %}<p class="sub">{{ page.subtitle }}</p>{% endif %}
+<main class="site-main"><div class="content-shell">
+<header class="page-header"><h1>{{ page.title }}</h1>{% if page.subtitle %}<p>{{ page.subtitle }}</p>{% endif %}</header>
+<article class="page-content">
 {{ content }}
-</main>
-<footer><div class="w">
-<span>© {{ site.time | date: "%Y" }} {{ site.title }}, São Carlos, Brazil</span>
-<a href="mailto:{{ site.email }}">{{ site.email }}</a>
+</article>
+</div></main>
+<footer class="site-footer"><div class="footer-shell">
+<span>© {{ site.time | date: "%Y" }} {{ site.title }}</span>
+<span class="footer-links"><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="https://github.com/valdemardev">github</a><a href="https://www.linkedin.com/in/valdemar-abrao-devesse/">linkedin</a></span>
 </div></footer>
+<script src="{{ '/js/main.js' | relative_url }}"></script>
 </body>
 </html>
