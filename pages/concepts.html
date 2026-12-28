@@ -1,0 +1,41 @@
+---
+layout: page
+title: "What I work with"
+subtitle: "The methods and tools behind the research and projects, in plain words."
+summary: "Methods and tools: mixed-integer programming, matheuristics, forecasting, AutoML and AI agents."
+permalink: /pages/concepts/
+---
+<h2>Optimization</h2>
+<article class="item"><span>Mixed-integer programming</span><div>
+<p>Describes a decision problem with variables that can be whole numbers, such as whether a physician works a given shift, and searches for the best plan that respects every rule.</p>
+<p class="src">Used in: <a href="/pages/publications/">Physician scheduling</a>, <a href="/pages/projects/">train crew scheduling</a>, electrical networks and glass production</p></div></article>
+<article class="item"><span>Lower bounds</span><div>
+<p>A proven limit on how good any solution to a minimization problem can be. The closer it sits to the plan in hand, the more certain you can be of that plan.</p>
+<p class="src">Used in: <a href="https://doi.org/10.1080/01605682.2022.2125841">The 2023 paper on linear approximations</a></p></div></article>
+<article class="item"><span>Relax-and-fix, fix-and-optimize</span><div>
+<p>Two ways to break up a model that is too large to solve at once. The first builds a solution piece by piece. The second improves it by reopening one part at a time.</p>
+<p class="src">Used in: <a href="https://doi.org/10.1016/j.omega.2026.103651">The 2026 paper in Omega</a></p></div></article>
+<article class="item"><span>Optimization under uncertainty</span><div>
+<p>Compares decisions across many possible futures. Conditional value at risk (CVaR) measures how bad the worst cases are on average, and Monte Carlo simulation generates the cases.</p>
+<p class="src">Used in: <a href="/pages/projects/">Electricity purchasing under hydrological risk</a></p></div></article>
+<h2>Data science</h2>
+<article class="item"><span>Forecasting for decisions</span><div>
+<p>A forecast is useful when it changes a decision. I have connected price forecasts to models that choose when and how much to buy.</p>
+<p class="src">Used in: <a href="/pages/projects/">Electricity purchasing under hydrological risk</a></p></div></article>
+<article class="item"><span>Trajectory prediction</span><div>
+<p>Linear regression, gradient boosting and LSTM networks compared on the same flights, with each flight kept whole in training or in test so the evaluation stays honest.</p>
+<p class="src">Used in: <a href="/pages/projects/">Aircraft trajectories in four dimensions</a></p></div></article>
+<article class="item"><span>Automated machine learning</span><div>
+<p>Letting a search procedure choose the model and its settings, instead of tuning them by hand.</p>
+<p class="src">Used in: <a href="/pages/collaborators/">Collaboration with Jan van Rijn, Leiden University</a></p></div></article>
+<h2>Agentic systems</h2>
+<article class="item"><span>AI agents and the Model Context Protocol</span><div>
+<p>An agent uses a language model to carry out a task with outside tools. The protocol gives it a standard way to reach them.</p>
+<p class="src">Used in: <a href="/pages/projects/">IT support requests at F1RST</a></p></div></article>
+<h2>Tools</h2>
+<ul class="list">
+<li>Optimization<small>Pyomo, CPLEX, Gurobi, GLPK</small></li>
+<li>Data science<small>Python, SQL, Power BI</small></li>
+<li>Agentic systems<small>Devin, MCP, ServiceNow and Microsoft Teams integration</small></li>
+<li>Software and platforms<small>C++, Java, PowerShell, FastAPI, Azure, GitHub Actions</small></li>
+</ul>

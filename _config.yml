@@ -1,0 +1,16 @@
+url: "https://valdemardev.github.io"
+baseurl: ""
+title: "Valdemar Abrão Devesse"
+description: "Operations research, data science and agentic AI. PhD in Computer Science and Computational Mathematics, University of São Paulo."
+email: valdemar.abrao@alumni.usp.br
+timezone: America/Sao_Paulo
+nav:
+  - [About, /]
+  - [Story, /pages/story/]
+  - [Projects, /pages/projects/]
+  - [Publications, /pages/publications/]
+  - [Concepts, /pages/concepts/]
+  - [Collaborators, /pages/collaborators/]
+  - [Code, /pages/code/]
+  - [CV, /pages/resume/]
+exclude: [README.md]
