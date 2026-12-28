@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valdemar Abrão Devesse</title>
+<meta name="claude:search" content="Personal research profile page for Valdemar Abrão Devesse, an operations research and data science researcher. Tells the story of the work, then lists applied projects, publications with links, collaborators, code, experience and teaching. White page with a portrait and a blue and amber shift roster drawing at the top. Also known as an academic homepage or portfolio.">
+<meta name="author" content="Valdemar Abrão Devesse">
+<meta name="description" content="Operations research, data science and agentic AI. PhD in Computer Science and Computational Mathematics, University of São Paulo.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Valdemar Abrão Devesse">
+<meta property="og:description" content="Operations research, data science and agentic AI. PhD, University of São Paulo.">
+<meta property="og:url" content="https://valdemardev.github.io/">
+<meta property="og:image" content="https://valdemardev.github.io/photo.jpg">
+<link rel="canonical" href="https://valdemardev.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#11141d);--ink:light-dark(#171a24,#eceef5);--mute:light-dark(#565c6e,#a7aec2);
+--line:light-dark(#dfe2ea,#2c3242);--link:light-dark(#2340c4,#9db0ff);
+--field:light-dark(#2340c4,#1c2f8f);--day:#ffc145;--night:#0e1a5c;--off:rgba(255,255,255,.13)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.62 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible{outline:3px solid var(--day);outline-offset:2px}
+.w{width:min(100% - 40px,1040px);margin-inline:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:4px 22px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;line-height:56px}
+nav a:hover{text-decoration:underline}
+nav a:first-child{font-weight:700;margin-right:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--bg)}
+.who{padding:clamp(36px,6vw,80px) clamp(24px,4vw,56px) clamp(32px,5vw,64px) max(20px,calc((100vw - 1040px)/2))}
+h1{font-size:clamp(34px,4.4vw,52px);line-height:1.06;letter-spacing:-.025em;margin:0 0 14px;font-weight:700;text-wrap:balance}
+.me{display:block;width:150px;height:150px;border-radius:10px;margin-bottom:24px}
+.role{font-weight:600;margin:0 0 20px}
+.who p{max-width:54ch}
+.links{display:flex;flex-wrap:wrap;gap:0 20px;margin:22px 0 0;padding:0;list-style:none;font-weight:600}
+.links a{display:inline-block;line-height:40px}
+figure{margin:0;background:var(--field);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:clamp(28px,4vw,56px) max(24px,3vw)}
+.grid{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:clamp(3px,.45vw,6px)}
+.grid i{aspect-ratio:1;border-radius:22%;background:var(--off)}
+.grid .D{background:var(--day)}.grid .N{background:var(--night)}
+figcaption{margin-top:20px;font-size:14.5px;line-height:1.5;max-width:58ch}
+figcaption b{color:var(--day)}
+section{padding-block:clamp(40px,5.5vw,72px);border-top:1px solid var(--line)}
+h2{font-size:clamp(25px,2.8vw,33px);line-height:1.15;letter-spacing:-.018em;margin:0 0 26px;text-wrap:balance}
+h3{font-size:18px;line-height:1.35;margin:0 0 6px}
+.story{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 56px}
+.story p,.item p{margin:0 0 .8em}
+.item{display:grid;grid-template-columns:170px minmax(0,1fr);gap:4px 32px;padding-block:22px;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:0;padding-top:0}
+.item>span{color:var(--mute);font-size:15px}
+.item p{max-width:70ch}.item p:last-child{margin-bottom:0}
+.src{font-size:15px;color:var(--mute)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px}
+.two ul{margin:0;padding:0;list-style:none}.two li{padding-block:11px;border-top:1px solid var(--line)}
+.two li small{display:block;font-size:15px;color:var(--mute)}
+footer{background:var(--field);color:#fff;padding-block:44px}
+footer a{color:#fff}footer p{margin:0}footer h2{margin-bottom:10px}
+@media(max-width:760px){.hero,.story,.two{grid-template-columns:minmax(0,1fr)}.who{padding-inline:20px}figure{padding-inline:20px}.item{grid-template-columns:minmax(0,1fr)}nav a:first-child{margin-right:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="w">
+<a href="#top">Valdemar Devesse</a><a href="#story">Story</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#collaborators">Collaborators</a><a href="#code">Code</a><a href="#experience">Experience</a>
+</div></nav>
+
+<main id="top">
+<div class="hero">
+<div class="who">
+<img class="me" src="photo.jpg" width="150" height="150" alt="Portrait of Valdemar Abrão Devesse">
+<h1>Valdemar Abrão Devesse</h1>
+<p class="role">Operations research, data science and agentic AI</p>
+<p>I hold a PhD in Computer Science and Computational Mathematics from the University of São Paulo. I combine mathematical optimization, machine learning and software engineering to work on scheduling and resource allocation.</p>
+<p>My published research is mostly about one question: how to build emergency-room rosters that cover demand and still treat physicians fairly.</p>
+<ul class="links">
+<li><a href="https://scholar.google.com/citations?user=18G-qZIAAAAJ&hl=en">Google Scholar</a></li>
+<li><a href="https://orcid.org/0000-0002-2682-4222">ORCID</a></li>
+<li><a href="https://lattes.cnpq.br/7661335055494189">Lattes</a></li>
+<li><a href="https://github.com/valdemardev">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/valdemar-abrao-devesse/">LinkedIn</a></li>
+<li><a href="mailto:valdemar.abrao@alumni.usp.br">Email</a></li>
+</ul>
+</div>
+<figure>
+<div class="grid" id="roster" role="img" aria-label="Illustrative roster of eight physicians over sixteen days, with day shifts, night shifts and days off"></div>
+<figcaption>Eight physicians, sixteen days. Everyone works four <b>day shifts</b> and four night shifts (dark), nobody goes from a night straight into a day, and each shift has two people. This is an illustration, not study data.</figcaption>
+</figure>
+</div>
+
+<section id="story"><div class="w">
+<h2>Who works the night shift?</h2>
+<div class="story">
+<div>
+<p>I studied computer engineering at ISCTEM in Maputo, Mozambique, and from 2010 to 2014 built geographic information systems for land management and licensing at EXI. In one World Bank-supported project, digitizing the licensing workflow cut document processing from three months to one.</p>
+<p>In 2014 I started a master's at the University of São Paulo in São Carlos, on scheduling physicians in emergency departments. <a href="https://doi.org/10.11606/D.55.2016.tde-07112016-101859">The thesis</a> exposed a tension. A model that minimized the weighted sum of deviations often reached optimal solutions. One that minimized the largest deviation did not, but its schedules were better balanced.</p>
+</div>
+<div>
+<p>Both models had weak lower bounds, which makes it hard to prove how good a roster is. <a href="https://www.fsma.edu.br/si/edicao18/FSMA_SI_2016_2_Principal_4_en.pdf">Our 2017 paper</a> named that as the main drawback. <a href="https://doi.org/10.1080/01605682.2022.2125841">The 2023 paper</a> took it on with linear approximations of quadratic fairness costs.</p>
+<p><a href="https://doi.org/10.1016/j.omega.2026.103651">The 2026 paper in Omega</a> puts fairness directly in the objective and adds a relax-and-fix and fix-and-optimize method for large cases. It found feasible rosters for 19 of 24 benchmark instances, with more balanced workloads within physician categories. These are benchmarks, not live hospital data. Demand uncertainty and last-minute absences remain open.</p>
+</div>
+</div>
+</div></section>
+
+<section id="projects"><div class="w">
+<h2>The same reasoning, outside the hospital</h2>
+<article class="item"><span>Aviation<br>2025–2026</span><div>
+<h3>Predicting aircraft trajectories in four dimensions</h3>
+<p>As a research collaborator at the EMBRAPII unit at ICMC-USP, in a project with Atech (Embraer Group), ITA and Unesp, I prepared flight data and compared linear regression, gradient boosting and LSTM networks to predict latitude, longitude and altitude over time. Each flight stayed entirely in training or in test, to avoid data leakage. Predictions were served through FastAPI.</p>
+<p class="src">About the project: <a href="https://cemeai.icmc.usp.br/subsidiaria-da-embraer-e-usp-criam-sistema-avancado-de-previsao-de-voos/">CeMEAI announcement</a> (Portuguese)</p></div></article>
+<article class="item"><span>Energy<br>2022–2023</span><div>
+<h3>Buying electricity under hydrological risk</h3>
+<p>During my postdoc at ICMC-USP, supervised by André Carlos Ponce de Leon Ferreira de Carvalho, I worked on a project with Volt Robotics and Auren Energia. I connected price forecasts to Pyomo portfolio models that decide when and how much to buy, assessed downside risk with CVaR and Monte Carlo simulation, and built Azure pipelines for rainfall, reservoir and demand data.</p>
+<p>Volt Robotics reports price-forecast accuracy above 76% and benefits above R$ 100 million for the project as a whole.</p>
+<p class="src">About the project: <a href="https://voltrobotics.com.br/nossos-cases/ia-e-ciencia-de-dados-gestao-do-risco-hidrologico/">Volt Robotics case</a> (Portuguese)</p></div></article>
+<article class="item"><span>Rail<br>2021–2022</span><div>
+<h3>Scheduling train crews on the Vitória a Minas Railway</h3>
+<p>At Mogai I built crew scheduling models for a Vale rail operation with 320 locomotives and 600 crews, covering working hours, rest, travel and continuity between assignments. Project results indicated about 60% less train idle time.</p>
+<p class="src">About the company's rail systems: <a href="https://mogai.com.br/solucoes-logistica/#maquete-ferroviaria-sgf">Mogai logistics solutions</a> (Portuguese)</p></div></article>
+<article class="item"><span>Banking technology<br>2022–2026</span><div>
+<h3>An AI agent for IT support requests</h3>
+<p>At F1RST, part of the Santander Group, I developed an agent that automates responses to software installation and support requests, using Devin and the Model Context Protocol to connect ServiceNow, Microsoft Teams and an internal tool.</p></div></article>
+</div></section>
+
+<section id="publications"><div class="w">
+<h2>Publications</h2>
+<div id="pubs"></div>
+</div></section>
+
+<section id="collaborators"><div class="w">
+<h2>People I have worked with</h2>
+<div class="two">
+<ul>
+<li>Claudio Fabiano Motta Toledo<small>ICMC-USP. PhD advisor and co-author, 2017 to 2026</small></li>
+<li>Kerem Akartunalı<small>University of Strathclyde, Glasgow. Co-author, 2019 to 2026</small></li>
+<li>Márcio da Silva Arantes<small>SENAI Innovation Institute, Florianópolis. Co-author, 2019 to 2026, and author of ProOF</small></li>
+<li>Maristela Oliveira dos Santos<small>ICMC-USP. Master's advisor and co-author</small></li>
+<li>André C. P. de Leon F. de Carvalho<small>ICMC-USP. Postdoctoral supervisor</small></li>
+</ul>
+<ul>
+<li>Jan van Rijn<small>Leiden University. Research collaboration on automated machine learning</small></li>
+<li>Flaviana Moreira de Souza Amorim<small>Federal Rural University of the Semi-Arid. Co-author, 2025</small></li>
+<li>Karla Barbosa de Freitas Spatti<small>ICMC-USP. Co-author, 2025</small></li>
+<li>Magna Paulina de Souza Ferreira<small>Maximia Tecnologias. Co-author, 2025</small></li>
+<li>Rafael Soares Ribeiro<small>ICMC-USP. Co-author, 2016</small></li>
+</ul>
+</div>
+</div></section>
+
+<section id="code"><div class="w">
+<h2>Code</h2>
+<article class="item"><span>Java, CPLEX</span><div><h3><a href="https://github.com/valdemardev/ProOF">ProOF</a></h3>
+<p>My fork of the optimization framework created by Márcio da Silva Arantes, where I am listed on the team. I added the physician scheduling model and the relax-and-fix and fix-and-optimize heuristics behind the Omega paper.</p></div></article>
+<article class="item"><span>Python</span><div><h3><a href="https://github.com/valdemardev/credit-default-risk-assessment">Credit default risk assessment</a></h3>
+<p>Predicts credit card default on a public UCI dataset, then uses the probabilities to decide when an intervention is worth its cost.</p></div></article>
+</div></section>
+
+<section id="experience"><div class="w">
+<h2>Experience and education</h2>
+<div class="two">
+<div><h3>Positions</h3><ul>
+<li>Research Collaborator, Applied Machine Learning<small>EMBRAPII Unit, ICMC-USP, 2025–2026</small></li>
+<li>Specialist I, IT Architecture<small>F1RST Tecnologia (Santander Group), 2022–2026</small></li>
+<li>Postdoctoral Researcher, Optimization under Uncertainty<small>ICMC-USP, July 2022 to August 2023</small></li>
+<li>Operations Research Analyst and Software Developer<small>Mogai Tecnologia de Informação, 2021–2022</small></li>
+<li>Software Developer and Database Administrator<small>EXI, Mozambique, 2010–2014</small></li>
+</ul></div>
+<div><h3>Education</h3><ul>
+<li>PhD, Computer Science and Computational Mathematics<small>University of São Paulo, 2016–2020. CAPES fellowship</small></li>
+<li>MSc, Computer Science and Computational Mathematics<small>University of São Paulo, 2014–2016. CNPq fellowship</small></li>
+<li>Undergraduate degree, Computer Engineering<small>ISCTEM, Maputo, 2007–2012. Research exchange at the Federal University of Juiz de Fora, Brazil, 2010</small></li>
+</ul></div>
+<div><h3>Teaching and service</h3><ul>
+<li>Four supervised teaching placements at USP<small>Linear Optimization (2015, 2016), Introduction to Computer Science Laboratory (2019), Introduction to Computer Science for Engineering (2020)</small></li>
+<li>Seven undergraduate capstone committees<small>USP, 2017–2019</small></li>
+<li>Peer reviewer<small>Journal of Scheduling, International Transactions in Operational Research, Computers and Electrical Engineering</small></li>
+</ul></div>
+<div><h3>Tools and languages</h3><ul>
+<li>Optimization<small>Mixed-integer programming, matheuristics, Pyomo, CPLEX, Gurobi, GLPK</small></li>
+<li>Data and software<small>Python, SQL, C++, Java, FastAPI, Azure, GitHub Actions. AWS Certified Cloud Practitioner</small></li>
+<li>Languages<small>Portuguese and English (professional), Spanish (intermediate)</small></li>
+</ul></div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="w">
+<h2>Get in touch</h2>
+<p>São Carlos, Brazil. <a href="mailto:valdemar.abrao@alumni.usp.br">valdemar.abrao@alumni.usp.br</a></p>
+</div></footer>
+
+<script>
+{
+const rows=['....NNN..DN.DD.D','.DDD...NN.N...DN','DNN.D.DD.....NN.','..NN..N.DDD.D..N','.D...N..DN.DNN.D','NN.D.DDN..DN....','D.D.DD..N..NN.N.','N..NN..D.N.D.DD.'];
+document.getElementById('roster').innerHTML=[...rows.join('')].map(c=>`<i class="${c==='.'?'':c}"></i>`).join('');
+// type, year, title, authors, venue, links
+const pubs=[
+['Journal article',2026,'A relax-and-fix and fix-and-optimize algorithm for physician scheduling in emergency rooms','Devesse, V. A. P. A., Akartunalı, K., Arantes, M. da S., Toledo, C. F. M.','Omega, 145, 103651',[['DOI','https://doi.org/10.1016/j.omega.2026.103651'],['PDF at Strathclyde','https://strathprints.strath.ac.uk/97196/7/Devesse-etal-Omega-2026-A-relax-and-fix-and-fix-and-optimize-algorithm.pdf'],['Code','https://github.com/valdemardev/ProOF']]],
+['Journal article',2023,'Linear approximations to improve lower bounds of a physician scheduling problem in emergency rooms','Devesse, V. A. P. A., Akartunalı, K., Arantes, M. da S., Toledo, C. F. M.','Journal of the Operational Research Society, 74(3), 888–904',[['DOI','https://doi.org/10.1080/01605682.2022.2125841'],['Accepted manuscript','https://strathprints.strath.ac.uk/id/eprint/82417']]],
+['Journal article',2017,'Fairness in physician scheduling problem in emergency rooms','Devesse, V. A. P. A., Santos, M. O. dos, Toledo, C. F. M.','Revista de Sistemas de Informação da FSMA, 18, 9–20',[['PDF','https://www.fsma.edu.br/si/edicao18/FSMA_SI_2016_2_Principal_4_en.pdf']]],
+['Conference paper',2025,'Grid Multi-Populational Genetic Algorithms applied to Glass Container Industry Problem','Amorim, F. M. de S., Ferreira, M. P. de S., Devesse, V. A. P. A., Arantes, M. da S., Toledo, C. F. M.','57th Brazilian Symposium on Operations Research (SBPO), Gramado',[['Proceedings','https://proceedings.science/p/212357?lang=pt-br'],['DOI','https://doi.org/10.59254/sbpo-2025-212357']]],
+['Conference paper',2025,'Reconfiguration of electrical distribution networks with minimization of losses: PQIM and fix-and-optimize heuristic-based approaches','Spatti, K., Arantes, M. da S., Devesse, V. A. P. A., Toledo, C. F. M.','57th Brazilian Symposium on Operations Research (SBPO), Gramado. In Portuguese',[['Proceedings','https://proceedings.science/p/212366?lang=en']]],
+['Conference presentation',2019,'Equity in emergency department physician scheduling using mathematical programming','Devesse, V. A. P. A., Arantes, M. da S., Akartunalı, K., Toledo, C. F. M.','51st Brazilian Symposium on Operations Research (SBPO), Limeira',[]],
+['Conference presentation',2016,'A mathematical programming heuristic for physician scheduling','Devesse, V. A. P. A., Ribeiro, R. S., Santos, M. O.','18th Latin-Iberian-American Conference on Operations Research (CLAIO), Santiago',[]],
+['PhD thesis',2020,'Mixed integer programming models for fairness based physician scheduling problem in emergency room','Devesse, V. A. P. A. Advisor: Toledo, C. F. M.','University of São Paulo',[['USP thesis library','https://www.teses.usp.br/teses/disponiveis/55/55134/tde-12112020-165604/']]],
+["Master's thesis",2016,'Solution methods applied to physician scheduling problems','Devesse, V. A. P. A. Advisor: Santos, M. O. dos','University of São Paulo. In Portuguese',[['DOI','https://doi.org/10.11606/D.55.2016.tde-07112016-101859']]]
+];
+document.getElementById('pubs').innerHTML=pubs.map(([t,y,h,a,v,l])=>`<article class="item"><span>${y}<br>${t}</span><div><h3>${h}</h3><p>${a.replace('Devesse, V. A. P. A.','<b>Devesse, V. A. P. A.</b>')}<br><em>${v}</em></p>${l.length?`<p class="src">${l.map(([n,u])=>`<a href="${u}">${n}</a>`).join(' · ')}</p>`:''}</div></article>`).join('');
+}
+</script>
+</body>
+</html>
